@@ -56,6 +56,11 @@ def compute_summary(
 
     raw_score = sum(e.points_awarded for e in evaluations)
 
+    max_possible_score = (must_total * 1.0) + (nice_total * 0.5)
+
+    normalized_score = 1.0 if max_possible_score == 0 else (raw_score / max_possible_score)
+
+
     unsupported_must_requirements = tuple(
         e.code for e in evaluations
         if e.importance == RequirementImportance.MUST
@@ -73,15 +78,17 @@ def compute_summary(
         or len(abstained_must_requirements) > 0
     )
 
+
     return EvaluationSummary(
         must_coverage=must_coverage,
         nice_coverage=nice_coverage,
         raw_score=raw_score,
+        normalized_score=normalized_score,
         has_must_gap=has_must_gap,
         unsupported_must_requirements=unsupported_must_requirements,
         abstained_must_requirements=abstained_must_requirements,
         must_gap_penalty_multiplier=1.0,
-        final_score=raw_score,
+        final_score=normalized_score,
     )
 def apply_must_gap_penalty(
     summary: EvaluationSummary) -> Tuple[EvaluationSummary, Tuple[DecisionLogEntry, ...]]:
@@ -92,11 +99,12 @@ def apply_must_gap_penalty(
             must_coverage=summary.must_coverage,
             nice_coverage=summary.nice_coverage,
             raw_score=summary.raw_score,
+            normalized_score=summary.normalized_score,
             has_must_gap=summary.has_must_gap,
             unsupported_must_requirements=summary.unsupported_must_requirements,
             abstained_must_requirements=summary.abstained_must_requirements,
             must_gap_penalty_multiplier=MUST_GAP_PENALTY_MULTIPLIER,
-            final_score=summary.raw_score * MUST_GAP_PENALTY_MULTIPLIER,
+            final_score=summary.normalized_score * MUST_GAP_PENALTY_MULTIPLIER,
         )
         log_entry = DecisionLogEntry(
             rule_id="MUST_GAP_PENALTY",
@@ -107,7 +115,7 @@ def apply_must_gap_penalty(
                 "abstained_must_codes": summary.abstained_must_requirements,
             },
             effect={"penalty_multiplier": MUST_GAP_PENALTY_MULTIPLIER, 
-            "applied_to": "raw_score",
+            "applied_to": "normalized_score",
             "resulting_score": updated_summary.final_score,
             },
             description="Applied MUST gap penalty due to unsupported or abstained MUST requirements.",

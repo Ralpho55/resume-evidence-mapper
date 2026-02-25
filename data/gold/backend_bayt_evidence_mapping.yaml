@@ -4,7 +4,7 @@ candidate_id: CAND_001
 evidence_links:
 
   - code: API_INTEGRATION_01
-    importance: must
+    importance: MUST
     status: SUPPORTED
     evidence_ids: [E001, E002, E003]
     rationale: >
@@ -13,7 +13,7 @@ evidence_links:
       with external services and frontend clients.
 
   - code: BACKEND_LOGIC_01
-    importance: must
+    importance: MUST
     status: SUPPORTED
     evidence_ids: [E001, E002, E003]
     rationale: >
@@ -21,7 +21,7 @@ evidence_links:
       including business rules, recommendation logic, and order flows.
 
   - code: DATA_MODELING_01
-    importance: must
+    importance: MUST
     status: SUPPORTED
     evidence_ids: [E001, E002, E003]
     rationale: >
@@ -30,7 +30,7 @@ evidence_links:
       and data modeling in the senior project.
 
   - code: CODE_QUALITY_01
-    importance: must
+    importance: MUST
     status: PARTIAL
     evidence_ids: [E001, E002, E003]
     rationale: >
@@ -38,7 +38,7 @@ evidence_links:
       but no explicit evidence of standards enforcement or reviews.
 
   - code: DEBUGGING_01
-    importance: must
+    importance: MUST
     status: SUPPORTED
     evidence_ids: [E001]
     rationale: >
@@ -46,7 +46,7 @@ evidence_links:
       in production-like systems.
 
   - code: MAINTENANCE_01
-    importance: must
+    importance: MUST
     status: SUPPORTED
     evidence_ids: [E001]
     rationale: >
@@ -54,7 +54,7 @@ evidence_links:
       and improving existing systems.
 
   - code: DOCUMENTATION_01
-    importance: must
+    importance: MUST
     status: SUPPORTED
     evidence_ids: [E002]
     rationale: >
@@ -62,7 +62,7 @@ evidence_links:
       documenting architecture, logic, and evaluation.
 
   - code: WEB_SECURITY_01
-    importance: must
+    importance: MUST
     status: PARTIAL
     evidence_ids: [E004]
     rationale: >
@@ -74,7 +74,7 @@ evidence_links:
   # =========================
 
   - code: API_DESIGN_01
-    importance: nice
+    importance: NICE
     status: PARTIAL
     evidence_ids: [E002, E003]
     rationale: >
@@ -82,7 +82,7 @@ evidence_links:
       or API specification artifacts are listed.
 
   - code: SQL_CORE_01
-    importance: nice
+    importance: NICE
     status: PARTIAL
     evidence_ids: [E001, E004]
     rationale: >
@@ -90,7 +90,7 @@ evidence_links:
       and coursework, but no explicit SQL-heavy project is listed.
 
   - code: TESTING_UNIT_01
-    importance: nice
+    importance: NICE
     status: PARTIAL
     evidence_ids: [E003]
     rationale: >
@@ -98,7 +98,7 @@ evidence_links:
       but no quantified coverage or test depth is provided.
 
   - code: TESTING_INTEGRATION_01
-    importance: nice
+    importance: NICE
     status: PARTIAL
     evidence_ids: [E003]
     rationale: >
@@ -106,7 +106,7 @@ evidence_links:
       but not explicitly documented.
 
   - code: SYSTEM_DESIGN_01
-    importance: nice
+    importance: NICE
     status: PARTIAL
     evidence_ids: [E002]
     rationale: >
@@ -114,7 +114,7 @@ evidence_links:
       but no evidence of large-scale or production architecture.
 
   - code: COLLABORATION_01
-    importance: must
+    importance: MUST
     status: SUPPORTED
     evidence_ids: [E001, E002, E003]
     rationale: >
@@ -122,7 +122,7 @@ evidence_links:
       projects demonstrate collaboration.
 
   - code: FRONTEND_INTEGRATION_01
-    importance: nice
+    importance: NICE
     status: PARTIAL
     evidence_ids: [E002, E003]
     rationale: >

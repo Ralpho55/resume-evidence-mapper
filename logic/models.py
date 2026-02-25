@@ -4,8 +4,8 @@ from typing import Tuple, Dict, Any
 
 
 class RequirementImportance(str, Enum):
-    MUST = "must"
-    NICE = "nice"
+    MUST = "MUST"
+    NICE = "NICE"
 
 
 class EvaluationStatus(str, Enum):
@@ -52,6 +52,7 @@ class EvaluationSummary:
     must_coverage: float
     nice_coverage: float
     raw_score: float
+    normalized_score: float
     has_must_gap: bool
     unsupported_must_requirements: Tuple[str, ...]
     abstained_must_requirements: Tuple[str, ...]

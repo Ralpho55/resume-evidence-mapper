@@ -4,7 +4,7 @@ candidate_id: CAND_001
 evidence_links:
 
   - code: BACKEND_LOGIC_01
-    importance: must
+    importance: MUST
     status: SUPPORTED
     evidence_ids: [E001, E002, E003]
     rationale: >
@@ -13,7 +13,7 @@ evidence_links:
       and Shoplite (order lifecycle and state handling).
 
   - code: API_DESIGN_01
-    importance: must
+    importance: MUST
     status: PARTIAL
     evidence_ids: [E002, E003]
     rationale: >
@@ -22,7 +22,7 @@ evidence_links:
       versioning, or ownership of API specifications.
 
   - code: API_INTEGRATION_01
-    importance: must
+    importance: MUST
     status: SUPPORTED
     evidence_ids: [E001, E002, E003]
     rationale: >
@@ -31,7 +31,7 @@ evidence_links:
       Spotify APIs, frontend clients).
 
   - code: DATA_MODELING_01
-    importance: must
+    importance: MUST
     status: SUPPORTED
     evidence_ids: [E001, E002, E003]
     rationale: >
@@ -40,7 +40,7 @@ evidence_links:
       and data entities in senior project.
 
   - code: SQL_CORE_01
-    importance: must
+    importance: MUST
     status: PARTIAL
     evidence_ids: [E001, E004]
     rationale: >
@@ -49,7 +49,7 @@ evidence_links:
       schema migrations are stated.
 
   - code: CODE_QUALITY_01
-    importance: must
+    importance: MUST
     status: PARTIAL
     evidence_ids: [E001, E002, E003]
     rationale: >
@@ -57,7 +57,7 @@ evidence_links:
       but no explicit standards, reviews, or tooling are cited.
 
   - code: TESTING_UNIT_01
-    importance: must
+    importance: MUST
     status: PARTIAL
     evidence_ids: [E003]
     rationale: >
@@ -66,7 +66,7 @@ evidence_links:
       are not explicitly documented.
 
   - code: DEBUGGING_01
-    importance: must
+    importance: MUST
     status: SUPPORTED
     evidence_ids: [E001]
     rationale: >
@@ -74,7 +74,7 @@ evidence_links:
       and fixing issues in an existing system.
 
   - code: MAINTENANCE_01
-    importance: must
+    importance: MUST
     status: SUPPORTED
     evidence_ids: [E001]
     rationale: >
@@ -82,7 +82,7 @@ evidence_links:
       improving existing Odoo modules.
 
   - code: SYSTEM_DESIGN_01
-    importance: nice
+    importance: NICE
     status: PARTIAL
     evidence_ids: [E002]
     rationale: >
@@ -91,7 +91,7 @@ evidence_links:
       scalability, or production design is stated.
 
   - code: DEVOPS_AWARENESS_01
-    importance: must
+    importance: MUST
     status: UNSUPPORTED
     evidence_ids: []
     rationale: >
@@ -99,7 +99,7 @@ evidence_links:
       or environment automation is present in resume.
 
   - code: CONTAINER_AWARE_01
-    importance: must
+    importance: MUST
     status: UNSUPPORTED
     evidence_ids: []
     rationale: >
@@ -107,7 +107,7 @@ evidence_links:
       but is not mentioned anywhere in the resume.
 
   - code: COLLABORATION_01
-    importance: must
+    importance: MUST
     status: SUPPORTED
     evidence_ids: [E001, E002, E003]
     rationale: >
