@@ -13,6 +13,7 @@ from .models import (
 
 from .rules import SCORING_TABLE, MUST_GAP_PENALTY_MULTIPLIER, LABEL_THRESHOLDS
 
+
 def score_requirement(mapping: RequirementMapping) -> RequirementEvaluation:
     points = SCORING_TABLE[mapping.importance][mapping.status]
 
@@ -153,3 +154,4 @@ def evaluate(mappings: Tuple[RequirementMapping, ...]) -> EvaluationResult:
         decision_log = log_entries,
         label=label,
     )
+
