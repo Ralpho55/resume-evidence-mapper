@@ -17,7 +17,7 @@ UPGRADE_PLAYBOOK = {
         "upgrade_goal":
             "Demonstrate explicit backend security implementation beyond coursework exposure.",
 
-        "why_current_evidence_is_partial":
+        "why_current_evidence_is_weak":
             "Current evidence shows coursework-level exposure but no clear implementation "
             "of authentication, request validation, or other backend security protections.",
 
@@ -44,7 +44,7 @@ UPGRADE_PLAYBOOK = {
         "upgrade_goal":
             "Demonstrate maintainable backend code structure and explicit quality practices.",
 
-        "why_current_evidence_is_partial":
+        "why_current_evidence_is_weak":
             "Projects demonstrate backend implementation but lack explicit evidence of "
             "maintainability practices such as refactoring, structure decisions, or "
             "quality-oriented documentation.",
@@ -74,7 +74,7 @@ UPGRADE_PLAYBOOK = {
         "upgrade_goal":
             "Show systematic unit testing of backend logic.",
 
-        "why_current_evidence_is_partial":
+        "why_current_evidence_is_weak":
             "Testing is mentioned but not strongly evidenced with clearly structured "
             "unit tests covering important logic paths.",
 
@@ -99,7 +99,7 @@ UPGRADE_PLAYBOOK = {
         "upgrade_goal":
             "Demonstrate practical relational database usage and SQL reasoning.",
 
-        "why_current_evidence_is_partial":
+        "why_current_evidence_is_weak":
             "Relational exposure exists but does not clearly show the candidate writing "
             "and reasoning about SQL queries or schema design.",
 
@@ -118,6 +118,163 @@ UPGRADE_PLAYBOOK = {
 
         "notes":
             "Backend roles typically expect direct interaction with relational databases."
+    },
+    
+    "API_DESIGN_01": {
+        "upgrade_goal":
+            "Demonstrate explicit ownership of API contract design, not only endpoint implementation.",
+
+        "why_current_evidence_is_weak":
+            "Current evidence shows API implementation, but not clear proof of designing request/response "
+            "contracts, route structure, validation behavior, or versioning decisions.",
+
+        "recommended_evidence": (
+            "documented endpoint contract",
+            "request and response schemas",
+            "validation rules and error response format",
+            "API route organization rationale",
+            "sample API documentation or OpenAPI-style spec",
+        ),
+
+        "smallest_credible_project_step":
+            "Document one backend project's API surface with endpoint purpose, input schema, output schema, "
+            "validation behavior, and error responses.",
+
+        "expected_status_after_upgrade": "SUPPORTED",
+
+        "notes":
+            "The requirement is satisfied more credibly by showing deliberate contract design decisions, "
+            "not just the existence of routes."
+    },
+
+    "TESTING_INTEGRATION_01": {
+        "upgrade_goal":
+            "Demonstrate integration testing of real backend component interactions.",
+
+        "why_current_evidence_is_weak":
+            "Testing is implied, but there is no strong evidence of tests verifying interactions across "
+            "multiple layers such as routes, services, persistence, or external integrations.",
+
+        "recommended_evidence": (
+            "integration tests for API endpoints",
+            "tests covering request-to-service-to-database flow",
+            "tests for error handling across component boundaries",
+            "documented test setup using isolated fixtures or test database",
+        ),
+
+        "smallest_credible_project_step":
+            "Add a small integration test suite for one backend project that exercises actual endpoint behavior "
+            "through multiple layers and document what is being verified.",
+
+        "expected_status_after_upgrade": "SUPPORTED",
+
+        "notes":
+            "Integration evidence should prove that components work together correctly, not only that isolated units pass."
+    },
+
+    "SYSTEM_DESIGN_01": {
+        "upgrade_goal":
+            "Demonstrate deliberate backend system design thinking and architectural reasoning.",
+
+        "why_current_evidence_is_weak":
+            "Current evidence suggests some architectural awareness, but does not clearly show explicit decisions "
+            "about component boundaries, data flow, responsibilities, or tradeoffs.",
+
+        "recommended_evidence": (
+            "architecture diagram",
+            "module responsibility breakdown",
+            "data flow explanation",
+            "design tradeoff notes",
+            "reasoning about scalability, maintainability, or failure handling",
+        ),
+
+        "smallest_credible_project_step":
+            "Create a short architecture note for one backend project explaining major components, "
+            "their responsibilities, key data flows, and at least two design tradeoffs.",
+
+        "expected_status_after_upgrade": "SUPPORTED",
+
+        "notes":
+            "For this project level, strong system design evidence is clear architecture reasoning, "
+            "not necessarily distributed systems complexity."
+    },
+
+    "FRONTEND_INTEGRATION_01": {
+        "upgrade_goal":
+            "Demonstrate credible backend-to-frontend integration awareness at the interface boundary.",
+
+        "why_current_evidence_is_weak":
+            "The resume suggests backend work consumed by frontend clients, but does not explicitly document "
+            "how backend contracts, payloads, or error behavior were shaped for frontend integration.",
+
+        "recommended_evidence": (
+            "documented API consumption by frontend client",
+            "example request and response payloads",
+            "CORS or client integration handling",
+            "error contract examples used by UI",
+            "notes on backend choices made to support frontend usability",
+        ),
+
+        "smallest_credible_project_step":
+            "Add a short integration note to one project showing how the backend is consumed by a frontend, "
+            "including payload shape, validation errors, and any client-facing design considerations.",
+
+        "expected_status_after_upgrade": "SUPPORTED",
+
+        "notes":
+            "This requirement is about interface coordination and practical integration, not claiming frontend ownership."
+    },
+
+    "DEVOPS_AWARENESS_01": {
+        "upgrade_goal":
+            "Demonstrate practical awareness of deployment and delivery workflow fundamentals.",
+
+        "why_current_evidence_is_weak":
+            "Current evidence does not show deployment workflow knowledge, CI/CD usage, environment handling, "
+            "or repeatable execution practices for backend projects.",
+
+        "recommended_evidence": (
+            "basic CI workflow",
+            "test automation on push or pull request",
+            "environment variable management",
+            "deployment steps documentation",
+            "runbook for local and staged execution",
+        ),
+
+        "smallest_credible_project_step":
+            "Add a simple CI pipeline that runs tests for one backend project and document how the project is configured "
+            "and executed across environments.",
+
+        "expected_status_after_upgrade": "SUPPORTED",
+
+        "notes":
+            "For an early-career backend candidate, DevOps awareness means showing disciplined workflow understanding, "
+            "not deep platform engineering."
+    },
+
+    "CONTAINER_AWARE_01": {
+        "upgrade_goal":
+            "Demonstrate practical container usage for backend project execution and consistency.",
+
+        "why_current_evidence_is_weak":
+            "There is currently no explicit evidence of Docker or container-based project setup, which leaves the "
+            "candidate unable to prove familiarity with a common backend delivery tool.",
+
+        "recommended_evidence": (
+            "Dockerfile for backend service",
+            "docker-compose setup for app and database",
+            "containerized local development workflow",
+            "README instructions for build and run steps",
+        ),
+
+        "smallest_credible_project_step":
+            "Containerize one backend project with a Dockerfile and, if relevant, a compose file for its dependencies, "
+            "then document how to run it reproducibly.",
+
+        "expected_status_after_upgrade": "SUPPORTED",
+
+        "notes":
+            "The evidence should show the candidate can package and run a backend service consistently, not just mention Docker."
     },
 
 }

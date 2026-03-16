@@ -45,14 +45,18 @@ def print_plan(plan) -> None:
             print(f"  Goal: {item.upgrade_goal}")
             print(f"  Smallest step: {item.smallest_credible_project_step}")
 
-path = ROOT / "data" / "gold" / "backend_yorkpress_evidence_mapping.yaml"
+#path = ROOT / "data" / "gold" / "backend_yorkpress_evidence_mapping.yaml"
+path = ROOT / "data" / "gold" / "backend_bayt_evidence_mapping.yaml"
+
 
 
 mappings = load_requirement_mappings(path)
 
 result = evaluate(mappings)
 
-plan = build_gap_upgrade_plan("JD003", result)
+#plan = build_gap_upgrade_plan("JD003", result)
+plan = build_gap_upgrade_plan("JD005", result)
+
 
 print("=== EVALUATION RESULT ===")
 print(f"Label: {result.label.value}")

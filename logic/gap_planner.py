@@ -28,7 +28,7 @@ def build_gap_upgrade_item(
         importance = evaluation.importance,
         current_status= evaluation.status,
         priority = priority,
-        why_it_matters=playbook_entry["why_current_evidence_is_partial"],
+        why_it_matters=playbook_entry["why_current_evidence_is_weak"],
         upgrade_goal=playbook_entry["upgrade_goal"],
         recommended_evidence=tuple(playbook_entry["recommended_evidence"]),
         smallest_credible_project_step=playbook_entry["smallest_credible_project_step"],
