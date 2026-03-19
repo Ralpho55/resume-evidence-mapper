@@ -278,3 +278,145 @@ UPGRADE_PLAYBOOK = {
     },
 
 }
+
+FAMILY_FALLBACK_PLAYBOOK = {
+    "API": {
+        "why_current_evidence_is_weak":
+            "Current evidence does not clearly demonstrate deliberate API contract design, validation behavior, or interface decisions.",
+        "upgrade_goal":
+            "Demonstrate explicit backend API design capability.",
+        "recommended_evidence": (
+            "documented endpoint contracts",
+            "request and response schemas",
+            "validation and error response rules",
+            "API design notes or spec",
+        ),
+        "smallest_credible_project_step":
+            "Document one backend API with endpoint purpose, input and output schemas, validation, and error handling.",
+        "expected_status_after_upgrade": "SUPPORTED",
+        "notes":
+            "Family fallback guidance for API-related requirements.",
+    },
+    "TESTING": {
+        "why_current_evidence_is_weak":
+            "Current evidence does not clearly demonstrate systematic backend testing coverage.",
+        "upgrade_goal":
+            "Demonstrate stronger backend testing practice.",
+        "recommended_evidence": (
+            "unit or integration tests",
+            "edge-case coverage",
+            "documented test setup",
+            "proof of repeatable test execution",
+        ),
+        "smallest_credible_project_step":
+            "Add a focused test suite for one backend project and document what logic or interactions it verifies.",
+        "expected_status_after_upgrade": "SUPPORTED",
+        "notes":
+            "Family fallback guidance for testing-related requirements.",
+    },
+    "SQL": {
+        "why_current_evidence_is_weak":
+            "Current evidence does not clearly demonstrate practical relational database usage or SQL reasoning.",
+        "upgrade_goal":
+            "Demonstrate applied SQL and relational design capability.",
+        "recommended_evidence": (
+            "schema design",
+            "joins and filtering queries",
+            "constraints or indexing choices",
+            "documented SQL examples",
+        ),
+        "smallest_credible_project_step":
+            "Add a small relational schema and several meaningful SQL queries to a backend project, then explain what they show.",
+        "expected_status_after_upgrade": "SUPPORTED",
+        "notes":
+            "Family fallback guidance for SQL-related requirements.",
+    },
+    "SYSTEM": {
+        "why_current_evidence_is_weak":
+            "Current evidence does not clearly document architecture decisions, component boundaries, or system tradeoffs.",
+        "upgrade_goal":
+            "Demonstrate backend system design reasoning.",
+        "recommended_evidence": (
+            "architecture diagram",
+            "component responsibility notes",
+            "data flow explanation",
+            "design tradeoff writeup",
+        ),
+        "smallest_credible_project_step":
+            "Write a short architecture note for one backend project covering components, responsibilities, flows, and tradeoffs.",
+        "expected_status_after_upgrade": "SUPPORTED",
+        "notes":
+            "Family fallback guidance for system-design-related requirements.",
+    },
+    "DEVOPS": {
+        "why_current_evidence_is_weak":
+            "Current evidence does not demonstrate deployment workflow, automation, or environment management practices.",
+        "upgrade_goal":
+            "Demonstrate practical delivery workflow awareness.",
+        "recommended_evidence": (
+            "CI workflow",
+            "automated test execution",
+            "environment configuration handling",
+            "deployment or run instructions",
+        ),
+        "smallest_credible_project_step":
+            "Add a simple CI pipeline to one backend project and document how it is configured and run.",
+        "expected_status_after_upgrade": "SUPPORTED",
+        "notes":
+            "Family fallback guidance for DevOps-related requirements.",
+    },
+    "CONTAINER": {
+        "why_current_evidence_is_weak":
+            "Current evidence does not demonstrate containerized backend execution or packaging.",
+        "upgrade_goal":
+            "Demonstrate practical container usage for backend projects.",
+        "recommended_evidence": (
+            "Dockerfile",
+            "compose configuration if needed",
+            "containerized run workflow",
+            "README run instructions",
+        ),
+        "smallest_credible_project_step":
+            "Containerize one backend project and document how to build and run it consistently.",
+        "expected_status_after_upgrade": "SUPPORTED",
+        "notes":
+            "Family fallback guidance for container-related requirements.",
+    },
+    "WEB_SECURITY": {
+        "why_current_evidence_is_weak":
+            "Current evidence does not clearly demonstrate backend security protections or implementation decisions.",
+        "upgrade_goal":
+            "Demonstrate practical backend security implementation.",
+        "recommended_evidence": (
+            "authentication or authorization flow",
+            "input validation",
+            "security mitigation notes",
+            "documented secure handling choices",
+        ),
+        "smallest_credible_project_step":
+            "Add authentication and request validation to one backend project and document the protections implemented.",
+        "expected_status_after_upgrade": "SUPPORTED",
+        "notes":
+            "Family fallback guidance for security-related requirements.",
+    },
+    "FRONTEND": {
+        "why_current_evidence_is_weak":
+            "Current evidence does not clearly show backend-to-frontend interface coordination or client-facing contract design.",
+        "upgrade_goal":
+            "Demonstrate practical backend integration support for frontend clients.",
+        "recommended_evidence": (
+            "example payloads",
+            "documented client-facing API behavior",
+            "error contract examples",
+            "integration notes",
+        ),
+        "smallest_credible_project_step":
+            "Document how one backend API is consumed by a frontend, including payloads, validation errors, and integration considerations.",
+        "expected_status_after_upgrade": "SUPPORTED",
+        "notes":
+            "Family fallback guidance for frontend-integration-related requirements.",
+    },
+}
+
+
+
